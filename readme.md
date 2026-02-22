@@ -102,7 +102,8 @@ This opens the robot control interface.
 
 ## 📸 Robot Photos
 
-Pictures of the robot and build process are included in the **GitHub Wiki**.
+Pictures of the robot and build process are available in the  
+[GitHub Wiki](https://github.com/Karencheenn/Forge2026/wiki/Lillard-Launch-System-%E2%80%94-Forge-2026-Robot). 
 
 ---
 
