@@ -10,6 +10,7 @@ int ENA=3;
 int IN1=6;
 int IN2=7;
 int ENB=11;
+int IN3=9;
 int IN4=10;
 int gDelay;
 
